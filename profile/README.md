@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Minimal Monochrome SVG Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0a0a0a&height=140&section=header&text=KERNEL%20Q&fontSize=42&fontColor=f5f5f5&fontAlignY=50&desc=Systems-Grade%20AI%20Infrastructure%20%26%20Developer%20Tooling&descSize=15&descColor=888888&descAlignY=76" alt="Kernel Q Banner" width="100%" />
+<img src="./Background.jpg" alt="Kernel Q Banner" width="100%" />
 
 <br />
 
